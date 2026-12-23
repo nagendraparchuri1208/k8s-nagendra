@@ -51,6 +51,11 @@ Worker Nodes are the machines (virtual or physical) where your actual containeri
 • Pod: The smallest deployable unit in Kubernetes. A Pod wraps one or more tightly coupled containers along with shared storage and a unique IP address.
 
 
+what is Dockershim
+-----------------
+ Dockershim was a built-in translation layer (adapter) inside the Kubernetes kubelet that allowed Kubernetes to communicate with Docker Engine
+  Kubernetes introduced the CRI (Container Runtime Interface) standard so it could plug into any container runtime. Since Docker was built before CRI existed and didn't support it natively, Kubernetes built dockershim as a bridge to translate CRI calls into Docker API calls.
+  
 
 
 
