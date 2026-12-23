@@ -42,6 +42,15 @@ k8s Architecture
 • cloud-controller-manager: Connects your cluster to your cloud provider's API (AWS, Azure, GCP) to manage cloud load balancers, storage volumes, and nodes. (Only used in cloud environments).
 
 
+. Worker Nodes
+
+Worker Nodes are the machines (virtual or physical) where your actual containerized applications run.
+• kubelet: An agent running on every Worker Node. It talks to the API Server, receives Pod instructions, and makes sure the containers inside those Pods are running and healthy.
+• kube-proxy: Manages network rules on each node so Pods can communicate with each other and receive traffic from outside the cluster.
+• Container Runtime: The underlying software responsible for pulling images and running containers (e.g., containerd, CRI-O).
+• Pod: The smallest deployable unit in Kubernetes. A Pod wraps one or more tightly coupled containers along with shared storage and a unique IP address.
+
+
 
 
 
